@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XYLORYN</string>
+    <string name="brand_name">XYLORYN</string>
+    <string name="brand_slogan">القوة. السكون. السيطرة.</string>
+
+    <!-- Single Vehicle & Owner Identity -->
+    <string name="vehicle_model">XYLORYN SUPER EDITION SP</string>
+    <string name="vehicle_edition">محرك Wankel Rotary ثلاثي الدوارات • سوبركار</string>
+    <string name="owner_default_name">كريم</string>
+    <string name="owner_full_name">Kareem</string>
+    <string name="owner_tier">دائرة المؤسسين • نشط</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">صباح الخير، %1$s</string>
+    <string name="greeting_afternoon">مساء النور، %1$s</string>
+    <string name="greeting_evening">مساء الخير، %1$s</string>
+
+    <!-- Biometric Security -->
+    <string name="biometric_title">التحقق من مالك XYLORYN</string>
+    <string name="biometric_subtitle">صادق بالبصمة أو وسيلة الأمان المعتمدة لفتح تطبيق XYLORYN SUPER EDITION SP</string>
+    <string name="biometric_unlock_btn">المصادقة بالبصمة</string>
+    <string name="biometric_retry_btn">إعادة المحاولة</string>
+    <string name="biometric_locked_title">وصول محمي</string>
+    <string name="biometric_locked_hint">مطلوب التحقق بالبصمة أو رمز الجهاز. لا يتم تخزين أي بيانات حيوية داخل التطبيق.</string>
+    <string name="biometric_err_failed">لم يتم التعرف على البصمة. يرجى المحاولة مجدداً.</string>
+    <string name="biometric_err_canceled">تم إلغاء المصادقة. اضغط أدناه للمتابعة.</string>
+    <string name="biometric_err_unavailable">وسائل المصادقة الحيوية غير متاحة على هذا الجهاز.</string>
+
+    <!-- Engine Start Experience -->
+    <string name="engine_start_btn">ENGINE START</string>
+    <string name="engine_stop_btn">إيقاف المحرك</string>
+    <string name="engine_state_off">ENGINE OFF</string>
+    <string name="engine_state_ignition">IGNITION</string>
+    <string name="engine_state_starting">ENGINE STARTING</string>
+    <string name="engine_state_running">ENGINE RUNNING</string>
+    <string name="engine_sim_note">محاكاة داخل التطبيق فقط — لا تشغّل محرك سيارة حقيقية</string>
+    <string name="rpm_unit">دورة/د</string>
+    <string name="rotary_spec_badge">3-ROTOR WANKEL</string>
+
+    <!-- Notifications (Simulation) -->
+    <string name="notifications_title">مركز التنبيهات</string>
+    <string name="notifications_subtitle">سجل محاكاة للسيارة (تنبيه تجريبي جديد كل دقيقتين عند التفعيل)</string>
+    <string name="notifications_empty">جميع الأنظمة طبيعية. لا توجد تنبيهات تجريبية.</string>
+    <string name="notifications_toggle">تفعيل التنبيهات التجريبية (كل دقيقتين)</string>
+    <string name="notif_filter_all">الكل</string>
+    <string name="notif_severity_info">معلومة</string>
+    <string name="notif_severity_advisory">تنبيه</string>
+    <string name="notif_severity_priority">أولوية</string>
+    <string name="clear_all">مسح الكل</string>
+    <string name="close">إغلاق</string>
+
+    <string name="sim_alert_maint">XYLORYN: موعد الصيانة الدورية يقترب (محاكاة).</string>
+    <string name="sim_alert_cooling">XYLORYN: نظام التبريد يعمل ضمن الحالة التجريبية الطبيعية (محاكاة).</string>
+    <string name="sim_alert_tires">XYLORYN: يوجد تنبيه تجريبي لمراجعة ضغط الإطارات (محاكاة).</string>
+    <string name="sim_alert_systems">XYLORYN: اكتمل فحص الأنظمة التجريبي (محاكاة).</string>
+    <string name="sim_alert_security">XYLORYN: تم تأمين المحيط الأمني في الوضع التجريبي (محاكاة).</string>
+
+    <!-- Hero & Demo Labels -->
+    <string name="demo_data_badge">بيانات تجريبية</string>
+    <string name="demo_disclaimer">نموذج تفاعلي — بيانات وأوامر محاكاة فقط</string>
+    <string name="studio_lights_on">إضاءة الاستوديو نشطة</string>
+    <string name="health_summary_label">صحة المركبة</string>
+    <string name="health_summary_val">98% مثالية</string>
+
+    <!-- Vehicle Intelligence -->
+    <string name="section_vehicle_status">ذكاء المركبة</string>
+    <string name="refresh_telemetry">تحديث</string>
+    <string name="loading_telemetry">جاري مزامنة البيانات التجريبية…</string>
+    <string name="error_telemetry_title">انقطاع رابط القياس عن بُعد</string>
+    <string name="error_telemetry_body">تعذر الوصول إلى بوابة المركبة التجريبية. تحقق وأعد المحاولة.</string>
+    <string name="retry">إعادة المحاولة</string>
+
+    <string name="status_connection">الاتصال</string>
+    <string name="status_connected">متصل (تجريبي)</string>
+    <string name="status_disconnected">غير متصل (تجريبي)</string>
+    <string name="status_connection_sub">قياس 5G • 14 مللي ثانية</string>
+    <string name="status_lock">الأمان</string>
+    <string name="status_locked">مغلقة</string>
+    <string name="status_unlocked">مفتوحة</string>
+    <string name="status_lock_sub_locked">المحيط مؤمّن</string>
+    <string name="status_lock_sub_unlocked">المقصورة متاحة</string>
+    <string name="status_battery">البطارية</string>
+    <string name="status_battery_sub">12.8 فولت • مثالي</string>
+    <string name="status_fuel">مستوى الوقود</string>
+    <string name="status_fuel_sub">مدى 490 كم تقريباً</string>
+    <string name="status_tires">ضغط الإطارات</string>
+    <string name="status_tires_sub">الزوايا الأربع مثالية</string>
+    <string name="status_engine">حالة المحرك</string>
+    <string name="status_engine_temp">حرارة المحرك</string>
+    <string name="status_gearbox">ناقل الحركة</string>
+    <string name="status_gearbox_val">7 سرعات تتابعي • توقف</string>
+    <string name="status_cooling">نظام التبريد</string>
+    <string name="status_cooling_val">مثالي • دورة 78°م</string>
+    <string name="status_maintenance">حالة الصيانة</string>
+    <string name="status_maintenance_val">ضمن الجدول • 3,570 كم</string>
+
+    <!-- Quick Actions -->
+    <string name="section_quick_actions">التحكم الذكي</string>
+    <string name="quick_actions_note">محاكاة واجهة فقط</string>
+    <string name="action_lock">قفل</string>
+    <string name="action_unlock">فتح القفل</string>
+    <string name="action_lights">الإضاءة</string>
+    <string name="action_climate">التكييف</string>
+    <string name="action_trunk">الصندوق</string>
+    <string name="action_find">تحديد الموقع</string>
+
+    <string name="confirm_locked">تجريبي: تم قفل المركبة وتأمين المحيط</string>
+    <string name="confirm_unlocked">تجريبي: تم فتح قفل المركبة</string>
+    <string name="confirm_lights_on">تجريبي: تم تشغيل إضاءة الماتريكس المميزة</string>
+    <string name="confirm_lights_off">تجريبي: تم إطفاء الإضاءة الخارجية</string>
+    <string name="confirm_climate_on">تجريبي: تم ضبط تكييف المقصورة على %1$d°م</string>
+    <string name="confirm_climate_off">تجريبي: التكييف في وضع الاستعداد</string>
+    <string name="confirm_trunk_open">تجريبي: تم فتح صندوق الكربون الخلفي</string>
+    <string name="confirm_trunk_closed">تجريبي: تم إغلاق الصندوق الخلفي</string>
+    <string name="confirm_find">تجريبي: المنارة نشطة — موقف B2 (18 متر)</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_vehicle">المركبة</string>
+    <string name="nav_controls">التحكم</string>
+    <string name="nav_services">الخدمات</string>
+    <string name="nav_profile">الملف الشخصي</string>
+
+    <!-- Vehicle Tab & Digital Garage -->
+    <string name="vehicle_screen_title">مركبتي XYLORYN</string>
+    <string name="tab_garage">المرآب الرقمي</string>
+    <string name="tab_intelligence">الذكاء</string>
+    <string name="tab_trips_nav">الملاحة والرحلات</string>
+    <string name="vehicle_gallery_title">معرض استوديو XYLORYN</string>
+    <string name="drag_to_rotate_hint">زوايا تصوير متناسقة لسيارة XYLORYN SUPER EDITION SP</string>
+    <string name="view_front">الأمام</string>
+    <string name="view_rear">الخلف</string>
+    <string name="view_side">الجانب</string>
+    <string name="view_interior">الداخلية</string>
+    <string name="view_engine">المحرك</string>
+    <string name="paint_preview_title">إضاءة الاستوديو</string>
+    <string name="paint_obsidian">كربون أوبسيديان</string>
+    <string name="paint_crimson">قرمزي خفي</string>
+    <string name="paint_titanium">تيتانيوم مثلج</string>
+
+    <string name="vehicle_specs_title">مواصفات المركبة</string>
+    <string name="spec_vin_label">معرف المركبة التجريبي</string>
+    <string name="spec_vin_val">XYL-SP3R-2026-001</string>
+    <string name="spec_power_label">منظومة الدفع</string>
+    <string name="spec_power_val">محرك Wankel Rotary ثلاثي الدوارات</string>
+    <string name="spec_output_label">القوة القصوى (تجريبي)</string>
+    <string name="spec_output_val">980 حصان • حد 9,500 دورة/د</string>
+    <string name="spec_transmission_label">ناقل الحركة</string>
+    <string name="spec_transmission_val">7 سرعات تتابعي • توقف</string>
+    <string name="spec_odometer_label">عداد المسافة (تجريبي)</string>
+    <string name="spec_odometer_val">1,430 كم</string>
+
+    <string name="analytics_title">تحليلات الأداء (تجريبي)</string>
+    <string name="analytics_fuel_trend">استهلاك الوقود • متوسط 14.2 لتر/100كم</string>
+    <string name="analytics_health_trend">حرارة وصحة المحرك الدوار • 98%</string>
+    <string name="timeline_title">السجل الزمني لملكية المركبة</string>
+    <string name="nav_map_title">ملاحة XYLORYN (تجريبي)</string>
+    <string name="nav_saved_places">المواقع المحفوظة</string>
+    <string name="trip_reports_title">تقارير الرحلات</string>
+
+    <!-- Controls Tab -->
+    <string name="controls_screen_title">التحكم الذكي</string>
+    <string name="tab_remote">التحكم</string>
+    <string name="tab_climate">المناخ</string>
+    <string name="tab_security">الأمان</string>
+    <string name="tab_media">الوسائط</string>
+    <string name="controls_demo_banner">معاينة تفاعلية للتحكم — لا ترسل أوامر لمركبة حقيقية</string>
+    <string name="drive_mode_title">وضعية القيادة</string>
+    <string name="mode_silence">سكون</string>
+    <string name="mode_control">سيطرة</string>
+    <string name="mode_power">قوة</string>
+    <string name="window_status_title">حالة النوافذ والصندوق</string>
+    <string name="windows_closed">جميع النوافذ محكمة الإغلاق</string>
+    <string name="windows_vented">تهوية المقصورة نشطة (10%)</string>
+    <string name="toggle_vent">تبديل التهوية</string>
+    <string name="trunk_open">الصندوق مفتوح</string>
+    <string name="trunk_closed">الصندوق مغلق</string>
+    <string name="climate_target_title">درجة حرارة المقصورة</string>
+    <string name="climate_scheduler_title">مجدول التكييف</string>
+    <string name="ambient_glow_title">الإضاءة القرمزية الداخلية</string>
+    <string name="valet_mode_title">وضع الخادم الأمني (Valet)</string>
+    <string name="valet_mode_sub">تقييد السرعة وقفل صندوق القفازات</string>
+
+    <!-- Security & Digital Key -->
+    <string name="digital_key_title">مفتاح XYLORYN الرقمي (تجريبي)</string>
+    <string name="digital_key_sub">مفتاح NFC / UWB جاهز • بوابة البصمة مفعلة</string>
+    <string name="door_status_all_closed">جميع الأبواب والغطاء والصندوق مؤمّنة</string>
+    <string name="privacy_mode_title">وضع خصوصية البيانات</string>
+    <string name="privacy_mode_sub">إيقاف تسجيل مواقع الرحلات مؤقتاً</string>
+    <string name="access_history_title">سجل الوصول</string>
+
+    <!-- Media -->
+    <string name="media_title">استوديو XYLORYN الصوتي</string>
+    <string name="media_services">الخدمات المدعومة (تجريبي): Spotify • Apple Music • Tidal</string>
+
+    <!-- Services Tab -->
+    <string name="services_screen_title">خدمات المالك</string>
+    <string name="tab_maintenance">الصيانة</string>
+    <string name="tab_ota">التحديثات</string>
+    <string name="tab_assistance">الطوارئ والمساعدة</string>
+    <string name="service_concierge_title">كونسيرج أتيليه XYLORYN</string>
+    <string name="service_concierge_sub">مستشار ملكية خاص على مدار الساعة ونقل مغلق</string>
+    <string name="service_book_cta">طلب موعد تجريبي</string>
+    <string name="service_booked_msg">تجريبي: تم تسجيل طلب الكونسيرج باسم Kareem.</string>
+    <string name="service_maintenance_title">العناية المجدولة القادمة</string>
+    <string name="service_maintenance_sub">فحص المحرك ثلاثي الدوارات والزيت • متبقي 3,570 كم</string>
+    <string name="service_roadside_title">المساعدة الفورية على الطريق</string>
+    <string name="service_roadside_sub">إرسال مباشر عبر GPS • تغطية عالمية</string>
+    <string name="service_manual_title">دليل المالك الرقمي</string>
+    <string name="service_manual_sub">العناية بالمحرك الدوار وتجهيز الحلبات والكربون</string>
+
+    <!-- OTA -->
+    <string name="ota_title">مركز التحديثات الهوائية (OTA)</string>
+    <string name="ota_current_ver">النظام الحالي: XYLORYN OS 3.0.0</string>
+    <string name="ota_available_title">تحديث متاح: v3.1.0</string>
+    <string name="ota_available_sub">معايرة حرارية للمحرك ثلاثي الدوارات ودقة الماتريكس (تجريبي).</string>
+    <string name="ota_install_cta">محاكاة فحص التحديث</string>
+    <string name="ota_up_to_date">تجريبي: تم تجهيز حزمة التحديث للتوقف القادم.</string>
+
+    <!-- Emergency Mode -->
+    <string name="emergency_mode_title">المساعدة الطارئة</string>
+    <string name="emergency_mode_sub">إجراءات سلامة سريعة الوصول (واجهة تجريبية)</string>
+    <string name="emergency_call_sos">محاكاة إرسال نداء استغاثة</string>
+    <string name="emergency_sos_sent">تجريبي: تم تجهيز إحداثيات الطوارئ ومعرف المركبة للإرسال.</string>
+    <string name="faq_title">الأسئلة الشائعة</string>
+
+    <!-- Profile Tab -->
+    <string name="profile_screen_title">ملف المالك</string>
+    <string name="membership_card_title">بطاقة مالك XYLORYN الرقمية</string>
+    <string name="membership_id">معرف المالك • XYL-KRM-001</string>
+    <string name="driver_profiles_title">تجربة السائق</string>
+    <string name="monthly_usage_title">ملخص الاستخدام الشهري (تجريبي)</string>
+    <string name="theme_section_title">سمة الواجهة</string>
+    <string name="theme_obsidian">أوبسيديان</string>
+    <string name="theme_blood_red">أحمر دموي</string>
+    <string name="theme_titanium">تيتانيوم</string>
+    <string name="language_section_title">اللغة والمنطقة</string>
+    <string name="language_english">English (LTR)</string>
+    <string name="language_arabic">العربية (RTL)</string>
+    <string name="demo_tools_title">تشخيص النموذج التجريبي</string>
+    <string name="simulate_loading">محاكاة حالة التحميل</string>
+    <string name="simulate_error">محاكاة خطأ الاتصال</string>
+    <string name="app_version_footer">تطبيق XYLORYN الرسمي للمالك • V3.0</string>
+</resources>

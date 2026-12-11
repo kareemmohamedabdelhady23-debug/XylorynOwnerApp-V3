@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XYLORYN</string>
+    <string name="brand_name">XYLORYN</string>
+    <string name="brand_slogan">POWER. SILENCE. CONTROL.</string>
+
+    <!-- Single Vehicle & Owner Identity -->
+    <string name="vehicle_model">XYLORYN SUPER EDITION SP</string>
+    <string name="vehicle_edition">3-ROTOR WANKEL ROTARY • SUPERCAR</string>
+    <string name="owner_default_name">Kareem</string>
+    <string name="owner_full_name">Kareem</string>
+    <string name="owner_tier">Founders Circle • Active</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good Morning, %1$s</string>
+    <string name="greeting_afternoon">Good Afternoon, %1$s</string>
+    <string name="greeting_evening">Good Evening, %1$s</string>
+
+    <!-- Biometric Security -->
+    <string name="biometric_title">XYLORYN Owner Verification</string>
+    <string name="biometric_subtitle">Authenticate with fingerprint or device credential to access XYLORYN SUPER EDITION SP</string>
+    <string name="biometric_unlock_btn">Authenticate</string>
+    <string name="biometric_retry_btn">Try Again</string>
+    <string name="biometric_locked_title">Protected Access</string>
+    <string name="biometric_locked_hint">Biometric or device credential required. No biometric data is stored by this app.</string>
+    <string name="biometric_err_failed">Authentication not recognized. Please try again.</string>
+    <string name="biometric_err_canceled">Authentication canceled. Tap below to unlock.</string>
+    <string name="biometric_err_unavailable">Biometric or device credential unavailable on this device.</string>
+
+    <!-- Engine Start Experience -->
+    <string name="engine_start_btn">ENGINE START</string>
+    <string name="engine_stop_btn">STOP ENGINE</string>
+    <string name="engine_state_off">ENGINE OFF</string>
+    <string name="engine_state_ignition">IGNITION</string>
+    <string name="engine_state_starting">ENGINE STARTING</string>
+    <string name="engine_state_running">ENGINE RUNNING</string>
+    <string name="engine_sim_note">In-App Simulation Only — Does not start a real vehicle</string>
+    <string name="rpm_unit">RPM</string>
+    <string name="rotary_spec_badge">3-ROTOR WANKEL</string>
+
+    <!-- Notifications (Simulation) -->
+    <string name="notifications_title">Notification Center</string>
+    <string name="notifications_subtitle">Simulated Vehicle Feed (New demo alert every 2 min when enabled)</string>
+    <string name="notifications_empty">All systems nominal. No simulated notifications.</string>
+    <string name="notifications_toggle">Enable Demo Alerts (2-min interval)</string>
+    <string name="notif_filter_all">All</string>
+    <string name="notif_severity_info">Info</string>
+    <string name="notif_severity_advisory">Advisory</string>
+    <string name="notif_severity_priority">Priority</string>
+    <string name="clear_all">Clear All</string>
+    <string name="close">Close</string>
+
+    <string name="sim_alert_maint">XYLORYN: Scheduled maintenance is approaching (Simulation).</string>
+    <string name="sim_alert_cooling">XYLORYN: Cooling system is operating within normal demo range (Simulation).</string>
+    <string name="sim_alert_tires">XYLORYN: Demo alert to review tire pressure (Simulation).</string>
+    <string name="sim_alert_systems">XYLORYN: Simulated systems check completed (Simulation).</string>
+    <string name="sim_alert_security">XYLORYN: Perimeter security armed in Demo Mode (Simulation).</string>
+
+    <!-- Hero & Demo Labels -->
+    <string name="demo_data_badge">DEMO DATA</string>
+    <string name="demo_disclaimer">Interactive Prototype — Simulated Telemetry &amp; Commands Only</string>
+    <string name="studio_lights_on">Studio Accent Lights Active</string>
+    <string name="health_summary_label">Vehicle Health</string>
+    <string name="health_summary_val">98% Optimal</string>
+
+    <!-- Vehicle Intelligence (9) -->
+    <string name="section_vehicle_status">Vehicle Intelligence</string>
+    <string name="refresh_telemetry">Refresh</string>
+    <string name="loading_telemetry">Synchronizing demo telemetry…</string>
+    <string name="error_telemetry_title">Telemetry Link Interrupted</string>
+    <string name="error_telemetry_body">Unable to reach simulated vehicle gateway. Check demo state and retry.</string>
+    <string name="retry">Retry</string>
+
+    <string name="status_connection">Connection</string>
+    <string name="status_connected">Connected (Demo)</string>
+    <string name="status_disconnected">Offline (Demo)</string>
+    <string name="status_connection_sub">5G Telemetry • 14 ms</string>
+    <string name="status_lock">Security</string>
+    <string name="status_locked">Locked</string>
+    <string name="status_unlocked">Unlocked</string>
+    <string name="status_lock_sub_locked">Perimeter Armed</string>
+    <string name="status_lock_sub_unlocked">Cabin Accessible</string>
+    <string name="status_battery">Battery</string>
+    <string name="status_battery_sub">12.8V • Optimal</string>
+    <string name="status_fuel">Fuel Level</string>
+    <string name="status_fuel_sub">490 km Est. Range</string>
+    <string name="status_tires">Tire Pressure</string>
+    <string name="status_tires_sub">All 4 Corners Optimal</string>
+    <string name="status_engine">Engine Status</string>
+    <string name="status_engine_temp">Engine Temp</string>
+    <string name="status_gearbox">Gearbox</string>
+    <string name="status_gearbox_val">7-Speed Sequential • Park</string>
+    <string name="status_cooling">Cooling System</string>
+    <string name="status_cooling_val">Optimal • 78°C Loop</string>
+    <string name="status_maintenance">Maintenance</string>
+    <string name="status_maintenance_val">On Schedule • 3,570 km</string>
+
+    <!-- Quick Actions -->
+    <string name="section_quick_actions">Smart Controls</string>
+    <string name="quick_actions_note">UI Simulation Only</string>
+    <string name="action_lock">Lock</string>
+    <string name="action_unlock">Unlock</string>
+    <string name="action_lights">Lights</string>
+    <string name="action_climate">Climate</string>
+    <string name="action_trunk">Trunk</string>
+    <string name="action_find">Find Vehicle</string>
+
+    <string name="confirm_locked">Demo: Vehicle Locked &amp; Perimeter Armed</string>
+    <string name="confirm_unlocked">Demo: Vehicle Unlocked</string>
+    <string name="confirm_lights_on">Demo: Signature Matrix Lights Illuminated</string>
+    <string name="confirm_lights_off">Demo: Exterior Lights Turned Off</string>
+    <string name="confirm_climate_on">Demo: Cabin Pre-Conditioning Set to %1$d°C</string>
+    <string name="confirm_climate_off">Demo: Cabin Climate Standby</string>
+    <string name="confirm_trunk_open">Demo: Rear Carbon Trunk Released</string>
+    <string name="confirm_trunk_closed">Demo: Rear Carbon Trunk Secured</string>
+    <string name="confirm_find">Demo: Beacon Active — Garage Bay B2 (18m)</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_vehicle">Vehicle</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Vehicle Tab & Digital Garage -->
+    <string name="vehicle_screen_title">My XYLORYN</string>
+    <string name="tab_garage">Digital Garage</string>
+    <string name="tab_intelligence">Intelligence</string>
+    <string name="tab_trips_nav">Navigation &amp; Trips</string>
+    <string name="vehicle_gallery_title">XYLORYN Studio Showcase</string>
+    <string name="drag_to_rotate_hint">Consistent studio perspectives of XYLORYN SUPER EDITION SP</string>
+    <string name="view_front">Front View</string>
+    <string name="view_rear">Rear View</string>
+    <string name="view_side">Side View</string>
+    <string name="view_interior">Interior View</string>
+    <string name="view_engine">Engine View</string>
+    <string name="paint_preview_title">Studio Lighting Tint</string>
+    <string name="paint_obsidian">Obsidian Carbon</string>
+    <string name="paint_crimson">Crimson Stealth</string>
+    <string name="paint_titanium">Titanium Frost</string>
+
+    <string name="vehicle_specs_title">Vehicle Specifications</string>
+    <string name="spec_vin_label">Demo Vehicle ID</string>
+    <string name="spec_vin_val">XYL-SP3R-2026-001</string>
+    <string name="spec_power_label">Powertrain</string>
+    <string name="spec_power_val">3-Rotor Wankel Rotary</string>
+    <string name="spec_output_label">Peak Output (Demo)</string>
+    <string name="spec_output_val">980 HP • 9,500 RPM Redline</string>
+    <string name="spec_transmission_label">Gearbox</string>
+    <string name="spec_transmission_val">7-Speed Sequential • Park</string>
+    <string name="spec_odometer_label">Odometer (Demo)</string>
+    <string name="spec_odometer_val">1,430 km</string>
+
+    <string name="analytics_title">Performance Analytics (Demo)</string>
+    <string name="analytics_fuel_trend">Fuel Consumption • 14.2 L/100km Avg</string>
+    <string name="analytics_health_trend">Rotary Thermal &amp; Health • 98%</string>
+    <string name="timeline_title">Vehicle Ownership Timeline</string>
+    <string name="nav_map_title">XYLORYN Navigation (Demo)</string>
+    <string name="nav_saved_places">Saved Locations</string>
+    <string name="trip_reports_title">Trip Reports</string>
+
+    <!-- Controls Tab -->
+    <string name="controls_screen_title">Smart Controls</string>
+    <string name="tab_remote">Remote</string>
+    <string name="tab_climate">Climate</string>
+    <string name="tab_security">Security</string>
+    <string name="tab_media">Media</string>
+    <string name="controls_demo_banner">Interactive Controls Preview — Does not transmit to a real vehicle</string>
+    <string name="drive_mode_title">Drive Profile</string>
+    <string name="mode_silence">SILENCE</string>
+    <string name="mode_control">CONTROL</string>
+    <string name="mode_power">POWER</string>
+    <string name="window_status_title">Window &amp; Trunk Status</string>
+    <string name="windows_closed">All Windows Sealed</string>
+    <string name="windows_vented">Cabin Vent Active (10%)</string>
+    <string name="toggle_vent">Toggle Vent</string>
+    <string name="trunk_open">Trunk Open</string>
+    <string name="trunk_closed">Trunk Closed</string>
+    <string name="climate_target_title">Cabin Temperature Target</string>
+    <string name="climate_scheduler_title">Climate Scheduler</string>
+    <string name="ambient_glow_title">Crimson Interior Glow</string>
+    <string name="valet_mode_title">Valet Security Mode</string>
+    <string name="valet_mode_sub">Caps speed and locks glovebox</string>
+
+    <!-- Security & Digital Key -->
+    <string name="digital_key_title">XYLORYN Digital Key (Demo)</string>
+    <string name="digital_key_sub">NFC / UWB Key Ready • Biometric Gate Active</string>
+    <string name="door_status_all_closed">All Doors, Hood &amp; Trunk Secured</string>
+    <string name="privacy_mode_title">Telemetry Privacy Mode</string>
+    <string name="privacy_mode_sub">Pause trip location logging</string>
+    <string name="access_history_title">Access History</string>
+
+    <!-- Media -->
+    <string name="media_title">XYLORYN Acoustic Studio</string>
+    <string name="media_services">Supported Services (Demo): Spotify • Apple Music • Tidal</string>
+
+    <!-- Services Tab -->
+    <string name="services_screen_title">Owner Services</string>
+    <string name="tab_maintenance">Maintenance</string>
+    <string name="tab_ota">OTA</string>
+    <string name="tab_assistance">Emergency &amp; Help</string>
+    <string name="service_concierge_title">XYLORYN Atelier Concierge</string>
+    <string name="service_concierge_sub">24/7 Private Ownership Advisor &amp; Enclosed Transport</string>
+    <string name="service_book_cta">Request Demo Appointment</string>
+    <string name="service_booked_msg">Demo: Concierge request logged for Kareem.</string>
+    <string name="service_maintenance_title">Next Scheduled Care</string>
+    <string name="service_maintenance_sub">3-Rotor Apex Seal &amp; Oil Inspection • 3,570 km remaining</string>
+    <string name="service_roadside_title">Priority Roadside Assistance</string>
+    <string name="service_roadside_sub">Direct GPS dispatch • Global Coverage</string>
+    <string name="service_manual_title">Digital Owner\'s Handbook</string>
+    <string name="service_manual_sub">Rotary Care, Track Prep &amp; Carbon Maintenance</string>
+
+    <!-- OTA -->
+    <string name="ota_title">OTA Updates Center</string>
+    <string name="ota_current_ver">Current OS: XYLORYN OS 3.0.0</string>
+    <string name="ota_available_title">Update Available: v3.1.0</string>
+    <string name="ota_available_sub">3-Rotor thermal calibration &amp; Matrix LED refinement (Demo).</string>
+    <string name="ota_install_cta">Simulate Update Check</string>
+    <string name="ota_up_to_date">Demo: Update package staged for next parked cycle.</string>
+
+    <!-- Emergency Mode -->
+    <string name="emergency_mode_title">Emergency Assistance</string>
+    <string name="emergency_mode_sub">Fast-access owner safety actions (Demo UI)</string>
+    <string name="emergency_call_sos">Simulated SOS Dispatch</string>
+    <string name="emergency_sos_sent">Demo: Emergency coordinates &amp; ID prepared for dispatch.</string>
+    <string name="faq_title">Frequently Asked Questions</string>
+
+    <!-- Profile Tab -->
+    <string name="profile_screen_title">Owner Profile</string>
+    <string name="membership_card_title">XYLORYN DIGITAL OWNER CARD</string>
+    <string name="membership_id">OWNER ID • XYL-KRM-001</string>
+    <string name="driver_profiles_title">Driver Experience</string>
+    <string name="monthly_usage_title">Monthly Usage Summary (Demo)</string>
+    <string name="theme_section_title">Interface Theme</string>
+    <string name="theme_obsidian">Obsidian</string>
+    <string name="theme_blood_red">Blood Red</string>
+    <string name="theme_titanium">Titanium</string>
+    <string name="language_section_title">Language &amp; Region</string>
+    <string name="language_english">English (LTR)</string>
+    <string name="language_arabic">العربية (RTL)</string>
+    <string name="demo_tools_title">Prototype Diagnostics</string>
+    <string name="simulate_loading">Simulate Loading State</string>
+    <string name="simulate_error">Simulate Connection Error</string>
+    <string name="app_version_footer">XYLORYN Official Owner App • V3.0</string>
+</resources>
